@@ -242,7 +242,4 @@ python main.py https://example.com
 
 This project is a clean and modular starter template for website summarization using LangGraph-style architecture. Perfect for learning, demos, and real-world usage.
 
-If you want, I can also create:
-✅ Architecture diagram
-✅ Flowchart
-✅ Video explanation script
+
